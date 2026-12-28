@@ -1,96 +1,88 @@
-<!-- MY TITTLE -->
-# Hello there! I'm Thejana <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">
+<div align="center">
+  <img src="./assets/hero.svg" alt="Thejana Sathsara — Glowing Animated Hero Banner" width="100%" />
 
-<!-- BADGES -->
+  <br/><br/>
 
-[![Youtube](https://img.shields.io/badge/YouTube%20Channel-ff0000?style=flat&labelColor=224242&logoColor=white&for-the-badge&logo=youtube)](https://www.youtube.com/channel/UCYhr7mjlaXXCset1vzm3Bow?sub_confirmation=1)&nbsp;
-[![Github](https://img.shields.io/badge/Github-000000?style=style=flat&labelColor=224242&logoColor=white&for-the-badge&logo=github)](https://github.com/thejana2010)
-
-<!-- INFO -->
-
-**About me**
-
-
-<!-- IMG -->
-
-<img width="55%" align="right" alt="img " src="https://raw.githubusercontent.com/onimur/.github/master/.resources/git-header.svg" />
-
-- 👨‍💻 I'm currently creating contents for [YouTube.](https://www.youtube.com/channel/UCYhr7mjlaXXCset1vzm3Bow)
-- ⁉️ I'm always looking for new things to learn.
-- 🦾 I love programming & developing bots.
-
-&nbsp;
-
-<!-- STATS -->
-
-# MY SOCIAL MEDIA STATICS
-
-<a href="https://github.com/thejana2010/handle-path-oz">
-    <img width="55%" align="right" alt="Onimur's github stats" src="https://github-readme-stats.vercel.app/api?username=thejana2010&show_icons=true&theme=midnight-purple" />
+  <a href="https://www.youtube.com/channel/UCYhr7mjlaXXCset1vzm3Bow?sub_confirmation=1">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://github.com/thejana2010">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00f2fe" alt="GitHub" />
+  </a>
+  <a href="https://t.me/thejanasathsara">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://ko-fi.com/thejanasathsara">
+    <img src="https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" />
   </a>
 
-- [![Profile views](https://gpvc.arturio.dev/thejana2010)](https://gpvc.arturio.dev/thejana2010)
-- [![GitHub followers](https://img.shields.io/github/followers/thejana2010.svg?style=social&label=Follow&maxAge=2592000)](https://github.com/thejana2010?tab=followers)
-- [![Youtubestats](https://img.shields.io/badge/YouTube%20Subscribers-ff0000?style=flat&labelColor=224242&logoColor=white&for-the-badge&logo=youtube)](https://socialblade.com/youtube/channel/UCYhr7mjlaXXCset1vzm3Bow/realtime)
+  <br/><br/>
 
-&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=thejana2010&style=for-the-badge&color=00f2fe&labelColor=0d1426" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/thejana2010?style=for-the-badge&color=a855f7&labelColor=0d1426&logo=github&logoColor=white" alt="GitHub Followers" />
+</div>
 
- #  <img src="https://c.tenor.com/LwULtPSWGTwAAAAi/trophy-joypixels.gif" width="30px"> GitHub Activity
- 
-![Metrics](https://metrics.lecoq.io/thejana2010?template=classic&isocalendar=1&languages=1&stars=1&followup=1&people=1&code=1&activity=1&achievements=1&notable=1&discussions=1&gists=1&lines=1&repositories=1&introduction=1&repositories=100&repositories.batch=100&repositories.forks=false&repositories.affiliations=owner&isocalendar.duration=half-year&languages.limit=8&languages.threshold=0%25&languages.colors=github&languages.sections=most-used&languages.indepth=false&languages.analysis.timeout=15&languages.categories=markup%2C%20programming&languages.recent.categories=markup%2C%20programming&languages.recent.load=300&languages.recent.days=14&stars.limit=4&followup.sections=repositories&followup.indepth=false&people.limit=24&people.identicons=false&people.size=28&people.types=followers%2C%20following&people.shuffle=false&code.lines=12&code.load=100&code.days=3&code.visibility=public&activity.limit=5&activity.load=300&activity.days=14&activity.visibility=all&activity.timestamps=false&activity.filter=all&achievements.threshold=C&achievements.secrets=true&achievements.display=detailed&achievements.limit=0&notable.from=organization&notable.repositories=false&notable.indepth=false&notable.types=commit&discussions.categories=true&discussions.categories.limit=0&introduction.title=true&config.timezone=Asia%2FColombo&config.twemoji=true)
+<br/>
 
-&nbsp;
+<img src="./assets/divider.svg" alt="divider" width="100%" />
 
-# LANGUAGES & TOOLS
+## ✨ About Me
 
-<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=thejana2010">
-    <img width="40%"align="right" alt="Onimur's github stats" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thejana2010&show_icons=true&theme=midnight-purple" />
+- 🛡️ Aspiring **Cybersecurity Engineer** exploring Linux, networking, and ethical hacking labs
+- 💻 Building native tools on **macOS** & **Linux**, plus automation bots and web projects
+- 🎥 Creating tech content on [YouTube](https://www.youtube.com/channel/UCYhr7mjlaXXCset1vzm3Bow)
+- 🎵 Writing original Sinhala music & experimenting with AI tools
+- 🚀 Always learning something new every day
+
+<img src="./assets/divider.svg" alt="divider" width="100%" />
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**SSH-VPN-Connect**](https://github.com/thejana2010/SSH-VPN-Connect) | Lightweight native macOS SSH SOCKS5 VPN client with liquid-glass UI, optional TLS SNI, and Touch ID Keychain support. | `Swift` |
+| [**TS_BOT**](https://github.com/thejana2010/TS_BOT) | Automation bot built with TypeScript. | `TypeScript` |
+| [**black-jack-game**](https://github.com/thejana2010/black-jack-game) | Classic Blackjack card game in the browser. | `JavaScript` |
+| [**creativityitechmasters**](https://github.com/thejana2010/creativityitechmasters) | Web project hosted on GitHub Pages. | `CSS` |
+
+<img src="./assets/divider.svg" alt="divider" width="100%" />
+
+## 🛠️ Languages & Tools
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=swift,py,ts,js,kotlin,android,bash,linux,docker,firebase,mysql,sqlite,git,github,vscode&perline=8&theme=dark" alt="Languages and Tools" />
+</div>
+
+<img src="./assets/divider.svg" alt="divider" width="100%" />
+
+## 📊 GitHub Activity & Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=thejana2010&theme=tokyonight&hide_border=true&border_radius=12&ring=00f2fe&fire=ec4899&currStreakLabel=a855f7" alt="GitHub Streak" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=thejana2010&theme=tokyo-night&hide_border=true&bg_color=0d1426&color=00f2fe&line=a855f7&point=ec4899" alt="GitHub Activity Graph" width="95%" />
+</div>
+
+<img src="./assets/divider.svg" alt="divider" width="100%" />
+
+## 🤝 Connect & Support
+
+<div align="center">
+  <a href="https://t.me/thejanasathsara">
+    <img src="https://img.shields.io/badge/Chat%20on%20Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Chat on Telegram" />
   </a>
+  <a href="https://www.youtube.com/channel/UCYhr7mjlaXXCset1vzm3Bow?sub_confirmation=1">
+    <img src="https://img.shields.io/badge/Subscribe%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Subscribe on YouTube" />
+  </a>
+  <a href="https://ko-fi.com/thejanasathsara">
+    <img src="https://img.shields.io/badge/Support%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
+  </a>
+</div>
 
+<br/>
 
-
-<!-- L&T -->
-<p>
-  <code><img width="10%" src="https://fedojo.com/wp-content/uploads/2019/03/logo-javascript-png-html-code-allows-to-embed-javascript-logo-in-your-website-587.png"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/android/android-ar21.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/gradle/gradle-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/circleci/circleci-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/json/json-ar21.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/sqlite/sqlite-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/firebase/firebase-ar21.svg"></code>
-  <br />
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/git-scm/git-scm-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/yaml/yaml-ar21.svg"></code>
-  <code><img width="10%" src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-ar21.svg"></code>
-</p>
-
-&nbsp;
-
-# My github stats
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=thejana2010" alt="thejana2010" /></a> </p>
-
-&nbsp;
-
-## 🎵 Now playing
-<a href="https://spotify.com/" target="_blank"><img src="https://novatorem.vercel.app/api/spotify" alt="Spotify"></a>
-
-&nbsp;
-<!-- end -->
-
-# CONTACT ME
-
-|  <a href="https://t.me/thejanasathsara"><img src="https://play-lh.googleusercontent.com/ZU9cSsyIJZo6Oy7HTHiEPwZg0m2Crep-d5ZrfajqtsH-qgUXSqKpNA2FpPDTn-7qA5Q=w240-h480-rw" width="150px" height="150px" /></a> |
-|:---------------------------------------------------------------------------------------------------------------------------------------: |
-|        <img src="https://c.tenor.com/oQImZjcKwBIAAAAi/backhand-index-pointing-up-joypixels.gif" width="30px">                     |
-
-## 💰 Support Me
-<a href="https://ko-fi.com/thejanasathsara" target="_blank"><img height="40" src="https://az743702.vo.msecnd.net/cdn/kofi3.png"/></a>
+<img src="./assets/footer.svg" alt="Glowing animated feather footer" width="100%" />
 
 <!---
 thejana2010/thejana2010 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
 --->

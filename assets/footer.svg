@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1426" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#1e1136" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#091020" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="footClip">
+      <rect width="900" height="120" rx="14" ry="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes sway {
+      0%, 100% { transform: translateY(0px) rotate(-12deg); }
+      50% { transform: translateY(-7px) rotate(4deg); }
+    }
+    @keyframes glowPulse {
+      0%, 100% { opacity: 0.7; }
+      50% { opacity: 1; }
+    }
+    .f-sway { transform-origin: 450px 52px; animation: sway 4.5s ease-in-out infinite; }
+    .glow-line { animation: glowPulse 3.5s ease-in-out infinite; }
+  </style>
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="120" fill="#060913"/>
+    <path d="M 0 58 Q 225 18 450 58 T 900 58 L 900 120 L 0 120 Z" fill="url(#wave1)" opacity="0.28" class="glow-line">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M 0 58 Q 225 18 450 58 T 900 58 L 900 120 L 0 120 Z;
+                M 0 48 Q 225 84 450 48 T 900 48 L 900 120 L 0 120 Z;
+                M 0 58 Q 225 18 450 58 T 900 58 L 900 120 L 0 120 Z"/>
+    </path>
+    <path d="M 0 72 Q 225 104 450 72 T 900 72 L 900 120 L 0 120 Z" fill="url(#wave2)">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M 0 72 Q 225 104 450 72 T 900 72 L 900 120 L 0 120 Z;
+                M 0 68 Q 225 40 450 68 T 900 68 L 900 120 L 0 120 Z;
+                M 0 72 Q 225 104 450 72 T 900 72 L 900 120 L 0 120 Z"/>
+    </path>
+    <g class="f-sway" filter="url(#fGlow)">
+      <path d="M 434 62 C 440 40, 452 26, 470 20 C 464 38, 452 52, 434 62 Z" fill="url(#wave1)"/>
+      <path d="M 432 64 L 470 20" stroke="#e0f2fe" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <text x="450" y="96" text-anchor="middle" font-family="'SF Mono', 'Fira Code', monospace" font-size="13" fill="#94a3b8" letter-spacing="1.5">
+      THANKS FOR VISITING  •  KEEP BUILDING  •  KEEP LEARNING
+    </text>
+  </g>
+</svg>
