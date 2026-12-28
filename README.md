@@ -1,8 +1,20 @@
+<a id="top"></a>
+
 <div align="center">
   <img src="./assets/hero.svg" alt="Thejana Sathsara — Glowing Animated Hero Banner" width="100%" />
 
   <br/><br/>
 
+  <!-- Interactive Quick-Jump Navigation -->
+  <a href="#-interactive-terminal"><kbd> &nbsp;💻 Terminal&nbsp; </kbd></a>
+  <a href="#-featured-projects"><kbd> &nbsp;🚀 Projects&nbsp; </kbd></a>
+  <a href="#-languages--tools"><kbd> &nbsp;🛠️ Stack&nbsp; </kbd></a>
+  <a href="#-github-activity--streak"><kbd> &nbsp;📊 Stats&nbsp; </kbd></a>
+  <a href="#-connect--support"><kbd> &nbsp;🤝 Connect&nbsp; </kbd></a>
+
+  <br/><br/>
+
+  <!-- Action Badges -->
   <a href="https://www.youtube.com/channel/UCYhr7mjlaXXCset1vzm3Bow?sub_confirmation=1">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
@@ -26,13 +38,62 @@
 
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
-## ✨ About Me
+## 💻 Interactive Terminal
+
+> Click any command below to expand it and explore my profile.
+
+<details open>
+<summary><code>$ whoami</code> &nbsp;—&nbsp; <b>About Me</b></summary>
+
+<br/>
 
 - 🛡️ Aspiring **Cybersecurity Engineer** exploring Linux, networking, and ethical hacking labs
 - 💻 Building native tools on **macOS** & **Linux**, plus automation bots and web projects
 - 🎥 Creating tech content on [YouTube](https://www.youtube.com/channel/UCYhr7mjlaXXCset1vzm3Bow)
 - 🎵 Writing original Sinhala music & experimenting with AI tools
-- 🚀 Always learning something new every day
+- 🚀 Always curious and learning something new every day
+
+</details>
+
+<details>
+<summary><code>$ cat environment.yml</code> &nbsp;—&nbsp; <b>My Setup & Lab</b></summary>
+
+<br/>
+
+```yaml
+daily_driver: macOS (Apple Silicon)
+security_labs:
+  - Kali Linux (local VM & Docker)
+  - Networking, SSH & TLS tunneling
+editor: VS Code + Terminal
+automation: Telegram bots & shell scripts
+```
+
+</details>
+
+<details>
+<summary><code>$ ./roadmap.sh --status</code> &nbsp;—&nbsp; <b>Current Learning Roadmap</b></summary>
+
+<br/>
+
+| Track | Focus | Status |
+| :--- | :--- | :--- |
+| **Cybersecurity** | Linux fundamentals, networking & ethical hacking labs | 🟢 Active |
+| **macOS / Swift** | Native UI & networking utilities | 🟢 Active |
+| **Automation & Bots** | TypeScript & Python Telegram bots | 🟡 Building |
+| **Web & Cloud** | Full-stack apps & self-hosted tooling | 🟡 Exploring |
+
+</details>
+
+<details>
+<summary><code>$ ls creative/</code> &nbsp;—&nbsp; <b>YouTube & Music Corner</b></summary>
+
+<br/>
+
+- 🎬 **YouTube Channel:** Tech tutorials, experiments, and builds — [Watch & Subscribe](https://www.youtube.com/channel/UCYhr7mjlaXXCset1vzm3Bow?sub_confirmation=1)
+- 🎶 **Music:** Writing original Sinhala songs and exploring AI-assisted music production
+
+</details>
 
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
@@ -45,6 +106,18 @@
 | [**black-jack-game**](https://github.com/thejana2010/black-jack-game) | Classic Blackjack card game in the browser. | `JavaScript` |
 | [**creativityitechmasters**](https://github.com/thejana2010/creativityitechmasters) | Web project hosted on GitHub Pages. | `CSS` |
 
+<details>
+<summary><b>📂 Click to view project highlights</b></summary>
+
+<br/>
+
+- **SSH-VPN-Connect** — Native Swift macOS client featuring a liquid-glass interface, optional TLS SNI, and Touch ID Keychain credential storage.
+- **TS_BOT** — Modular TypeScript bot project.
+- **black-jack-game** — Browser-based Blackjack game in vanilla JavaScript.
+- **creativityitechmasters** — Static web site powered by GitHub Pages.
+
+</details>
+
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
 ## 🛠️ Languages & Tools
@@ -52,6 +125,20 @@
 <div align="center">
   <img src="https://skillicons.dev/icons?i=swift,py,ts,js,kotlin,android,bash,linux,docker,firebase,mysql,sqlite,git,github,vscode&perline=8&theme=dark" alt="Languages and Tools" />
 </div>
+
+<br/>
+
+<details>
+<summary><b>🔎 Click to view categorized stack</b></summary>
+
+<br/>
+
+- **Languages:** Swift, Python, TypeScript, JavaScript, Kotlin, Bash
+- **Platforms & Labs:** macOS, Linux (Kali & Ubuntu), Android, Docker
+- **Databases & Services:** Firebase, MySQL, SQLite
+- **Workflow:** Git, GitHub, VS Code
+
+</details>
 
 <img src="./assets/divider.svg" alt="divider" width="100%" />
 
@@ -77,6 +164,10 @@
   <a href="https://ko-fi.com/thejanasathsara">
     <img src="https://img.shields.io/badge/Support%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
   </a>
+
+  <br/><br/>
+
+  <a href="#top"><kbd> &nbsp;⬆️ Back to Top&nbsp; </kbd></a>
 </div>
 
 <br/>
